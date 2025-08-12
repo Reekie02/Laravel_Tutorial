@@ -24,4 +24,14 @@ class ProvaController extends Controller
     {
         return view('about');
     }
+    public function esempio()
+    {
+        $items = ['Item 1', 'Item 2', 'Item 3'];
+        $title = 'Esempio di blade';
+        $numbers = [1, 2, 3, 4, 5];
+        $emptyArray = [];
+        $someValue = 'qualcosa';
+
+        return view('example', compact('items', 'title', 'numbers', 'emptyArray', 'someValue'));
+    }
 }
