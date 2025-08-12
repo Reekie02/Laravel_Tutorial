@@ -1,0 +1,1 @@
+<h1 class="display-1 text-center py-5 text-bg-dark">{{ $title ?? 'default title'}}</h1>

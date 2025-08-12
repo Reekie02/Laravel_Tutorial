@@ -1,7 +1,9 @@
 <?php
 
+use App\Http\Controllers\ProvaController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/', [ProvaController::class, 'home'])->name('home');
+Route::get('/prova', [ProvaController::class, 'provaFunction'])->name('prova');
+Route::post('/prova', [ProvaController::class, 'provaData'])->name('provaData');
+Route::get('/about', [ProvaController::class, 'about'])->name('about');
